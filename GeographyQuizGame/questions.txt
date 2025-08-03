@@ -1,0 +1,3 @@
+MCQ|1|cau 1|0|d|c|b|a
+OEQ|2|cau 2|hehe|hihi
+TFQ|3|cau 3|True
